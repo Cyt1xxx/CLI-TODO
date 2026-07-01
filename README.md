@@ -1,6 +1,7 @@
 # CLI-TODO
 
-A minimal interactive TODO app for the terminal. No database, no dependencies — just Python and a menu.
+A minimal interactive TODO app for the terminal.  
+Uses SQLite DBAPI to persist data on disk.
 
 ## Usage
 
